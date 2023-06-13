@@ -17,13 +17,11 @@
 `</head>`
 
 `<body>`
-`<h3>click no botão para exibir data e hora</h3>`
+`<h3>click no botão para exibir data e hora</h3>`;
 
-
-
-;
 * Passo 2: Em seguida criar um documento Java script com o nome desejado;
-* Passo 3: Criar uma frase e um botão basicos para exibir na sua pagina html o comando do botão sera ( `"<button type="button" onclick="NOME QUE DESEJAR ()">data e hora</button>"` );
+* Passo 3: Criar uma frase e um botão basicos para exibir na sua pagina html o comando do botão sera 
+( `"<button type="button" onclick="NOME QUE DESEJAR ()">data e hora</button>"` );
 * Passo 4: Vá no google e pesquise "w3schools java script" e pegue o codigo do Botão na parte de baixo da pagína;
 * Passo 5: Copie e cole no documento java que você criou anteriormente;
 * Passo 6: Agoras iremos fazer a conexão do documento java e do documento html para ser exibida na sua pagína;
