@@ -15,10 +15,6 @@
 * Passo 11: Abrir seu site e teste para ver se tudo esta fucionando e se esta como desejado;
 * Passo 12: Agora iremos colocar ele no servidor usando o xampp
 * Passo 13: Procurar o xampp em seu computador, se não tiver por favor baixar;
-* Passo 14: Abrir ele e ligar todos os servidores;~
-* Passo 14:
-* Passo 14:
-* Passo 14:
-* Passo 14:
-* Passo 14:
-* Passo 14:
+* Passo 14: Abrir ele e ligar todos os servidores;
+* Passo 15: Feito isso colocar a sua pasta html dentro da pasta "htdocs" localizada dentro da pasta "xampp" localizada no "disco local (C:)"
+* Passo 16: Para testar escrever no se navegador "LOCALHOST/nome da pasta colocada dentro do xamp" lembrando que nao pode conter espaçamento no nome da pasta,pronto está criada o seu site html com java scrpit.
